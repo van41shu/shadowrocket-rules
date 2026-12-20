@@ -16,7 +16,26 @@
 # USER-AGENT,*ExampleApp*
 
 # --- 自定义域名规则 ---
-
+DOMAIN-SUFFIX,fetchv.net
+DOMAIN-SUFFIX,file.notion.com
+DOMAIN-SUFFIX,losers.app
+DOMAIN-SUFFIX,1024videos.xyz
+DOMAIN-SUFFIX,pp.ua
+DOMAIN-SUFFIX,52a74.tvzdrzxmz.cc
+DOMAIN-SUFFIX,surrit.com
+DOMAIN-SUFFIX,zuise.co
+DOMAIN-SUFFIX,jhyfcdcjugdell.cfd
+DOMAIN-SUFFIX,yasetube.com
+DOMAIN-SUFFIX,doudou520.online
+DOMAIN-SUFFIX,fgxvqf.cn
+DOMAIN-SUFFIX,51cg1.com
+DOMAIN-SUFFIX,missav.ai
+DOMAIN-SUFFIX,hybgzs.com
+DOMAIN-SUFFIX,shenzaokeji.com
+DOMAIN-SUFFIX,checkcoverage.apple.com
+DOMAIN-SUFFIX,11yun.space
+DOMAIN-SUFFIX,kanav.ad
 
 # --- 自定义 IP 规则 ---
+IP-CIDR,161.153.42.22/32,no-resolve
 
