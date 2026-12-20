@@ -6,7 +6,6 @@
 
 - 本仓库归属 `van41shu/shadowrocket-rules`，已在 `.git/config` 中单独配置局部提交身份与专属凭据助手（自动读取 `gh auth token --user van41shu`）。
 - 日常修改直接执行 `git add` / `git commit` / `git push` 即可。
-- **禁止**执行 `gh auth switch` 改变全局活跃账号（全局保持 `van14shu`）。
 - 若需在本仓库执行 `gh` 命令（如 `gh repo view`、`gh api`），在单条命令前临时注入：`GH_TOKEN=$(gh auth token --user van41shu) gh ...`。
 
 ## 2. 规则集编写规范（`rules/*.list`）
