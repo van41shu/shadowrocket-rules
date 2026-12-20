@@ -34,5 +34,4 @@ DOMAIN-SUFFIX,11yun.space
 DOMAIN-SUFFIX,kanav.ad
 
 # --- 自定义 IP 规则 ---
-IP-CIDR,161.153.42.22/32,no-resolve
 
