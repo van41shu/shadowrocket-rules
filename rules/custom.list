@@ -1,0 +1,22 @@
+# Shadowrocket 自定义 RULE-SET 规则集
+# 维护账号: van41shu
+#
+# 注意事项:
+# 1. RULE-SET (.list) 文件内不要填写策略名 (如 PROXY / DIRECT / REJECT)，
+#    策略在小火箭导入该 RULE-SET 时统一指定。
+# 2. 以下示例默认全部注释，避免影响现有分流；需要时取消注释或直接追加规则。
+# 3. IP 规则建议加上 ,no-resolve，避免触发本地不必要的 DNS 解析。
+#
+# 语法示例:
+# DOMAIN,example.com
+# DOMAIN-SUFFIX,example.org
+# DOMAIN-KEYWORD,example-keyword
+# IP-CIDR,198.51.100.0/24,no-resolve
+# IP-CIDR6,2001:db8::/32,no-resolve
+# USER-AGENT,*ExampleApp*
+
+# --- 自定义域名规则 ---
+
+
+# --- 自定义 IP 规则 ---
+
